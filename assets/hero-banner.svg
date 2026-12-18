@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%" role="img" aria-label="Youssef Rahmouni — Software Developer, IT Systems &amp; AI Automation">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#110D24"/>
+      <stop offset="100%" stop-color="#08111E"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#DDD6FE"/>
+      <stop offset="75%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14182B" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0B0F1C" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#6D28D9" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#0284C7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="clipBanner">
+      <rect x="2" y="2" width="1196" height="316" rx="20"/>
+    </clipPath>
+
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8B5CF6" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: -1px; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(16px, -12px); }
+    }
+    @keyframes floatReverse {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-18px, 10px); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.85); }
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinRev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes scanSweep {
+      0% { transform: translateX(-350px); }
+      100% { transform: translateX(1350px); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.95; }
+    }
+
+    .orb1 { animation: floatSlow 9s ease-in-out infinite; }
+    .orb2 { animation: floatReverse 11s ease-in-out infinite; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out infinite; }
+    .pulse2 { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.8s ease-in-out 0.6s infinite; }
+    .pulse3 { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-in-out 1.2s infinite; }
+    .ring1 { transform-box: fill-box; transform-origin: center; animation: spinSlow 24s linear infinite; }
+    .ring2 { transform-box: fill-box; transform-origin: center; animation: spinRev 18s linear infinite; }
+    .scan { animation: scanSweep 7s linear infinite; }
+    .s1 { animation: twinkle 3.1s ease-in-out infinite; }
+    .s2 { animation: twinkle 4.2s ease-in-out 0.8s infinite; }
+    .s3 { animation: twinkle 3.7s ease-in-out 1.6s infinite; }
+  </style>
+
+  <g clip-path="url(#clipBanner)">
+    <!-- Base canvas -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#gridPattern)"/>
+
+    <!-- Ambient glowing nebula orbs -->
+    <circle cx="190" cy="70" r="240" fill="url(#orbViolet)" class="orb1"/>
+    <circle cx="960" cy="250" r="260" fill="url(#orbCyan)" class="orb2"/>
+    <circle cx="580" cy="310" r="180" fill="url(#orbEmerald)"/>
+
+    <!-- Subtle scanlight sweep -->
+    <rect x="0" y="0" width="260" height="320" fill="url(#scanGrad)" class="scan"/>
+
+    <!-- Starlight dots -->
+    <circle cx="88" cy="48" r="1.5" fill="#A78BFA" class="s1"/>
+    <circle cx="462" cy="42" r="1.8" fill="#38BDF8" class="s2"/>
+    <circle cx="660" cy="64" r="1.4" fill="#E2E8F0" class="s3"/>
+    <circle cx="745" cy="260" r="1.6" fill="#34D399" class="s1"/>
+    <circle cx="385" cy="276" r="1.3" fill="#A855F7" class="s2"/>
+    <circle cx="1140" cy="54" r="1.7" fill="#38BDF8" class="s3"/>
+
+    <!-- Top-left live status pill -->
+    <g transform="translate(52, 42)">
+      <rect x="0" y="0" width="332" height="28" rx="14" fill="#0F172A" fill-opacity="0.88" stroke="#34D399" stroke-opacity="0.4" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4.5" fill="#34D399" filter="url(#glow)" class="pulse"/>
+      <text x="29" y="18" class="mono" font-size="11" font-weight="600" fill="#A7F3D0" letter-spacing="0.8">ONLINE · AVAILABLE · GIRONA, SPAIN</text>
+    </g>
+
+    <!-- Main Hero Name -->
+    <text x="52" y="136" class="title" font-size="56" fill="url(#nameGrad)">YOUSSEF RAHMOUNI</text>
+
+    <!-- Accent divider line -->
+    <rect x="52" y="152" width="460" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+    <!-- Role Subtitle -->
+    <text x="52" y="186" class="mono" font-size="16" font-weight="600" fill="#E2E8F0" letter-spacing="0.4">Software Developer  <tspan fill="#7C3AED">·</tspan>  IT Systems &amp; Cloud  <tspan fill="#38BDF8">·</tspan>  AI Automation</text>
+
+    <!-- Tagline -->
+    <text x="52" y="218" class="sans" font-size="15" fill="#94A3B8">Bridging physical hardware, enterprise IT infrastructure &amp; modern full-stack apps.</text>
+
+    <!-- Bottom Credential Pills -->
+    <g transform="translate(52, 244)">
+      <rect x="0" y="0" width="184" height="32" rx="9" fill="#1E1B4B" fill-opacity="0.72" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="14" y="20" class="mono" font-size="11.5" font-weight="600" fill="#DDD6FE">CFGS DAM · Montilivi</text>
+
+      <rect x="196" y="0" width="186" height="32" rx="9" fill="#0C2538" fill-opacity="0.75" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="210" y="20" class="mono" font-size="11.5" font-weight="600" fill="#BAE6FD">SMX Top Class · 8.96</text>
+
+      <rect x="394" y="0" width="136" height="32" rx="9" fill="#0A2922" fill-opacity="0.75" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="409" y="20" class="mono" font-size="11.5" font-weight="600" fill="#A7F3D0">Cisco CCENT</text>
+
+      <rect x="542" y="0" width="128" height="32" rx="9" fill="#2A1230" fill-opacity="0.72" stroke="#E879F9" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="556" y="20" class="mono" font-size="11.5" font-weight="600" fill="#F5D0FE">10/10 IoT</text>
+    </g>
+
+    <!-- Right-side Holographic Architecture Node Card -->
+    <g transform="translate(772, 34)">
+      <rect x="0" y="0" width="380" height="252" rx="16" fill="url(#cardBg)" stroke="#7C3AED" stroke-opacity="0.38" stroke-width="1.2"/>
+
+      <!-- Card top bar -->
+      <rect x="0" y="0" width="380" height="34" rx="16" fill="#1E1B4B" fill-opacity="0.45"/>
+      <circle cx="18" cy="17" r="4" fill="#EF4444" fill-opacity="0.85"/>
+      <circle cx="32" cy="17" r="4" fill="#F59E0B" fill-opacity="0.85"/>
+      <circle cx="46" cy="17" r="4" fill="#10B981" fill-opacity="0.85"/>
+      <text x="66" y="21" class="mono" font-size="10.5" fill="#94A3B8">core://youssefrah16.sys</text>
+      <text x="330" y="21" class="mono" font-size="10" fill="#34D399" font-weight="700">v2.6</text>
+
+      <!-- Orbital Core Emblem -->
+      <g transform="translate(76, 134)">
+        <circle cx="0" cy="0" r="46" fill="none" stroke="#7C3AED" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="6 5" class="ring1"/>
+        <circle cx="0" cy="0" r="35" fill="none" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="10 6" class="ring2"/>
+        <circle cx="0" cy="0" r="24" fill="#161130" stroke="#A855F7" stroke-width="1.5"/>
+        <text x="0" y="5" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#F8FAFC">YR</text>
+        <text x="0" y="17" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#38BDF8">// 16</text>
+      </g>
+
+      <!-- 4 Live Stack Telemetry Rows -->
+      <g transform="translate(142, 54)">
+        <!-- Row 1 -->
+        <rect x="0" y="0" width="218" height="38" rx="8" fill="#0F172A" fill-opacity="0.85" stroke="#8B5CF6" stroke-opacity="0.28"/>
+        <circle cx="14" cy="19" r="3.5" fill="#A855F7" class="pulse"/>
+        <text x="26" y="16" class="mono" font-size="9.5" font-weight="700" fill="#C4B5FD">FULL-STACK &amp; APP</text>
+        <text x="26" y="30" class="mono" font-size="10" fill="#94A3B8">TS · Next.js · C# · Python</text>
+
+        <!-- Row 2 -->
+        <rect x="0" y="46" width="218" height="38" rx="8" fill="#0F172A" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.28"/>
+        <circle cx="14" cy="65" r="3.5" fill="#38BDF8" class="pulse2"/>
+        <text x="26" y="62" class="mono" font-size="9.5" font-weight="700" fill="#7DD3FC">SYSTEMS &amp; CLOUD</text>
+        <text x="26" y="76" class="mono" font-size="10" fill="#94A3B8">Linux · AD · M365 · Cisco</text>
+
+        <!-- Row 3 -->
+        <rect x="0" y="92" width="218" height="38" rx="8" fill="#0F172A" fill-opacity="0.85" stroke="#34D399" stroke-opacity="0.28"/>
+        <circle cx="14" cy="111" r="3.5" fill="#34D399" class="pulse3"/>
+        <text x="26" y="108" class="mono" font-size="9.5" font-weight="700" fill="#6EE7B7">AI &amp; HOMELAB</text>
+        <text x="26" y="122" class="mono" font-size="10" fill="#94A3B8">Proxmox · Ollama · Agents</text>
+
+        <!-- Row 4 -->
+        <rect x="0" y="138" width="218" height="38" rx="8" fill="#0F172A" fill-opacity="0.85" stroke="#F472B6" stroke-opacity="0.28"/>
+        <circle cx="14" cy="157" r="3.5" fill="#F472B6" class="pulse"/>
+        <text x="26" y="154" class="mono" font-size="9.5" font-weight="700" fill="#F9A8D4">HARDWARE &amp; IOT</text>
+        <text x="26" y="168" class="mono" font-size="10" fill="#94A3B8">ESP32 · C++ · Fusion 360</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Glowing Frame -->
+  <rect x="2" y="2" width="1196" height="316" rx="20" fill="none" stroke="url(#borderGrad)" stroke-width="1.6"/>
+</svg>

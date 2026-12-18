@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="100%" height="100%" role="img" aria-label="Youssef Rahmouni — Featured Projects Showcase">
+  <defs>
+    <linearGradient id="cardSurface" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111629"/>
+      <stop offset="100%" stop-color="#090D18"/>
+    </linearGradient>
+    <linearGradient id="accentBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="accentViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="accentEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="accentAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="accentPink" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 800; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+    @keyframes led {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .led1 { animation: led 2.4s ease-in-out infinite; }
+    .led2 { animation: led 2.8s ease-in-out 0.7s infinite; }
+    .led3 { animation: led 2.2s ease-in-out 1.3s infinite; }
+  </style>
+
+  <!-- CARD 1: AutoMed (Top Left) -->
+  <g transform="translate(8, 8)">
+    <rect x="0" y="0" width="382" height="178" rx="16" fill="url(#cardSurface)" stroke="#3B82F6" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="18" y="0" width="120" height="3" rx="1.5" fill="url(#accentBlue)"/>
+    <!-- Pill -->
+    <rect x="18" y="18" width="144" height="22" rx="11" fill="#172554" stroke="#3B82F6" stroke-opacity="0.45"/>
+    <circle cx="30" cy="29" r="3.2" fill="#60A5FA" class="led1"/>
+    <text x="40" y="33" class="mono" font-size="9.5" font-weight="700" fill="#93C5FD">10/10 CAPSTONE</text>
+    <!-- Mini Chip Icon -->
+    <g transform="translate(328, 16)">
+      <rect x="0" y="0" width="34" height="34" rx="8" fill="#1E3A8A" fill-opacity="0.35" stroke="#3B82F6" stroke-opacity="0.45"/>
+      <rect x="10" y="10" width="14" height="14" rx="2.5" fill="none" stroke="#60A5FA" stroke-width="1.6"/>
+      <line x1="14" y1="6" x2="14" y2="10" stroke="#60A5FA" stroke-width="1.5"/>
+      <line x1="20" y1="6" x2="20" y2="10" stroke="#60A5FA" stroke-width="1.5"/>
+      <line x1="14" y1="24" x2="14" y2="28" stroke="#60A5FA" stroke-width="1.5"/>
+      <line x1="20" y1="24" x2="20" y2="28" stroke="#60A5FA" stroke-width="1.5"/>
+      <line x1="6" y1="14" x2="10" y2="14" stroke="#60A5FA" stroke-width="1.5"/>
+      <line x1="6" y1="20" x2="10" y2="20" stroke="#60A5FA" stroke-width="1.5"/>
+      <line x1="24" y1="14" x2="28" y2="14" stroke="#60A5FA" stroke-width="1.5"/>
+      <line x1="24" y1="20" x2="28" y2="20" stroke="#60A5FA" stroke-width="1.5"/>
+    </g>
+    <text x="18" y="68" class="title" font-size="20" fill="#F8FAFC">AutoMed IoT</text>
+    <text x="18" y="92" class="sans" font-size="12.5" fill="#94A3B8">Automated smart pill dispenser with custom</text>
+    <text x="18" y="110" class="sans" font-size="12.5" fill="#94A3B8">3D chassis, servos &amp; REST API dashboard.</text>
+    <!-- Tech tags -->
+    <g transform="translate(18, 134)" class="mono" font-size="10" font-weight="600">
+      <rect x="0" y="0" width="56" height="24" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.35"/>
+      <text x="28" y="15.5" text-anchor="middle" fill="#93C5FD">ESP32</text>
+      <rect x="64" y="0" width="44" height="24" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.35"/>
+      <text x="86" y="15.5" text-anchor="middle" fill="#93C5FD">C++</text>
+      <rect x="116" y="0" width="84" height="24" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.35"/>
+      <text x="158" y="15.5" text-anchor="middle" fill="#93C5FD">Fusion 360</text>
+      <rect x="208" y="0" width="76" height="24" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.35"/>
+      <text x="246" y="15.5" text-anchor="middle" fill="#93C5FD">REST API</text>
+    </g>
+  </g>
+
+  <!-- CARD 2: Nexus HomeLab (Top Center) -->
+  <g transform="translate(409, 8)">
+    <rect x="0" y="0" width="382" height="178" rx="16" fill="url(#cardSurface)" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1.2"/>
+    <rect x="18" y="0" width="120" height="3" rx="1.5" fill="url(#accentViolet)"/>
+    <rect x="18" y="18" width="144" height="22" rx="11" fill="#2E1065" stroke="#A855F7" stroke-opacity="0.5"/>
+    <circle cx="30" cy="29" r="3.2" fill="#C084FC" class="led2"/>
+    <text x="40" y="33" class="mono" font-size="9.5" font-weight="700" fill="#E9D5FF">SELF-HOSTED AI</text>
+    <!-- Mini Server Icon -->
+    <g transform="translate(328, 16)">
+      <rect x="0" y="0" width="34" height="34" rx="8" fill="#4C1D95" fill-opacity="0.35" stroke="#A855F7" stroke-opacity="0.45"/>
+      <rect x="7" y="8" width="20" height="6" rx="1.5" fill="none" stroke="#C084FC" stroke-width="1.4"/>
+      <rect x="7" y="19" width="20" height="6" rx="1.5" fill="none" stroke="#C084FC" stroke-width="1.4"/>
+      <circle cx="11" cy="11" r="1.2" fill="#34D399"/>
+      <circle cx="11" cy="22" r="1.2" fill="#34D399"/>
+    </g>
+    <text x="18" y="68" class="title" font-size="20" fill="#F8FAFC">Nexus HomeLab</text>
+    <text x="18" y="92" class="sans" font-size="12.5" fill="#94A3B8">Private local AI &amp; virtualization stack with</text>
+    <text x="18" y="110" class="sans" font-size="12.5" fill="#94A3B8">isolated VMs, Docker &amp; zero-latency LLMs.</text>
+    <g transform="translate(18, 134)" class="mono" font-size="10" font-weight="600">
+      <rect x="0" y="0" width="70" height="24" rx="6" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.35"/>
+      <text x="35" y="15.5" text-anchor="middle" fill="#D8B4FE">Proxmox</text>
+      <rect x="78" y="0" width="60" height="24" rx="6" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.35"/>
+      <text x="108" y="15.5" text-anchor="middle" fill="#D8B4FE">Ollama</text>
+      <rect x="146" y="0" width="60" height="24" rx="6" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.35"/>
+      <text x="176" y="15.5" text-anchor="middle" fill="#D8B4FE">Docker</text>
+      <rect x="214" y="0" width="62" height="24" rx="6" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.35"/>
+      <text x="245" y="15.5" text-anchor="middle" fill="#D8B4FE">CasaOS</text>
+    </g>
+  </g>
+
+  <!-- CARD 3: StudyFlow DAM (Top Right) -->
+  <g transform="translate(810, 8)">
+    <rect x="0" y="0" width="382" height="178" rx="16" fill="url(#cardSurface)" stroke="#06B6D4" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="18" y="0" width="120" height="3" rx="1.5" fill="url(#accentCyan)"/>
+    <rect x="18" y="18" width="136" height="22" rx="11" fill="#083344" stroke="#22D3EE" stroke-opacity="0.45"/>
+    <circle cx="30" cy="29" r="3.2" fill="#34D399" class="led3"/>
+    <text x="40" y="33" class="mono" font-size="9.5" font-weight="700" fill="#A5F3FC">LIVE ON VERCEL</text>
+    <!-- Mini Calendar Icon -->
+    <g transform="translate(328, 16)">
+      <rect x="0" y="0" width="34" height="34" rx="8" fill="#164E63" fill-opacity="0.38" stroke="#22D3EE" stroke-opacity="0.45"/>
+      <rect x="8" y="10" width="18" height="16" rx="2.5" fill="none" stroke="#67E8F9" stroke-width="1.5"/>
+      <line x1="8" y1="15" x2="26" y2="15" stroke="#67E8F9" stroke-width="1.4"/>
+      <line x1="13" y1="7" x2="13" y2="11" stroke="#67E8F9" stroke-width="1.5"/>
+      <line x1="21" y1="7" x2="21" y2="11" stroke="#67E8F9" stroke-width="1.5"/>
+    </g>
+    <text x="18" y="68" class="title" font-size="20" fill="#F8FAFC">StudyFlow DAM</text>
+    <text x="18" y="92" class="sans" font-size="12.5" fill="#94A3B8">Full-stack academic tracker &amp; smart exam</text>
+    <text x="18" y="110" class="sans" font-size="12.5" fill="#94A3B8">calendar for CFGS DAM students &amp; peers.</text>
+    <g transform="translate(18, 134)" class="mono" font-size="10" font-weight="600">
+      <rect x="0" y="0" width="84" height="24" rx="6" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.35"/>
+      <text x="42" y="15.5" text-anchor="middle" fill="#A5F3FC">TypeScript</text>
+      <rect x="92" y="0" width="66" height="24" rx="6" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.35"/>
+      <text x="125" y="15.5" text-anchor="middle" fill="#A5F3FC">Next.js</text>
+      <rect x="166" y="0" width="76" height="24" rx="6" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.35"/>
+      <text x="204" y="15.5" text-anchor="middle" fill="#A5F3FC">Supabase</text>
+      <rect x="250" y="0" width="44" height="24" rx="6" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.35"/>
+      <text x="272" y="15.5" text-anchor="middle" fill="#A5F3FC">SQL</text>
+    </g>
+  </g>
+
+  <!-- CARD 4: AutoRadar (Bottom Left) -->
+  <g transform="translate(8, 204)">
+    <rect x="0" y="0" width="382" height="178" rx="16" fill="url(#cardSurface)" stroke="#10B981" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="18" y="0" width="120" height="3" rx="1.5" fill="url(#accentEmerald)"/>
+    <rect x="18" y="18" width="136" height="22" rx="11" fill="#022C22" stroke="#34D399" stroke-opacity="0.45"/>
+    <circle cx="30" cy="29" r="3.2" fill="#34D399" class="led2"/>
+    <text x="40" y="33" class="mono" font-size="9.5" font-weight="700" fill="#A7F3D0">LIVE ON VERCEL</text>
+    <!-- Mini Radar Icon -->
+    <g transform="translate(328, 16)">
+      <rect x="0" y="0" width="34" height="34" rx="8" fill="#064E3B" fill-opacity="0.4" stroke="#34D399" stroke-opacity="0.45"/>
+      <circle cx="17" cy="17" r="9" fill="none" stroke="#6EE7B7" stroke-width="1.4"/>
+      <circle cx="17" cy="17" r="4" fill="none" stroke="#6EE7B7" stroke-opacity="0.6" stroke-width="1.2"/>
+      <line x1="17" y1="17" x2="24" y2="11" stroke="#34D399" stroke-width="1.8"/>
+    </g>
+    <text x="18" y="68" class="title" font-size="20" fill="#F8FAFC">AutoRadar</text>
+    <text x="18" y="92" class="sans" font-size="12.5" fill="#94A3B8">Real-time automotive market scanner &amp;</text>
+    <text x="18" y="110" class="sans" font-size="12.5" fill="#94A3B8">automated Python + TypeScript analytics.</text>
+    <g transform="translate(18, 134)" class="mono" font-size="10" font-weight="600">
+      <rect x="0" y="0" width="84" height="24" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.35"/>
+      <text x="42" y="15.5" text-anchor="middle" fill="#A7F3D0">TypeScript</text>
+      <rect x="92" y="0" width="62" height="24" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.35"/>
+      <text x="123" y="15.5" text-anchor="middle" fill="#A7F3D0">Python</text>
+      <rect x="162" y="0" width="88" height="24" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.35"/>
+      <text x="206" y="15.5" text-anchor="middle" fill="#A7F3D0">Automation</text>
+    </g>
+  </g>
+
+  <!-- CARD 5: InvoiceExtract IA (Bottom Center) -->
+  <g transform="translate(409, 204)">
+    <rect x="0" y="0" width="382" height="178" rx="16" fill="url(#cardSurface)" stroke="#F59E0B" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="18" y="0" width="120" height="3" rx="1.5" fill="url(#accentAmber)"/>
+    <rect x="18" y="18" width="136" height="22" rx="11" fill="#451A03" stroke="#FBBF24" stroke-opacity="0.45"/>
+    <circle cx="30" cy="29" r="3.2" fill="#FBBF24" class="led1"/>
+    <text x="40" y="33" class="mono" font-size="9.5" font-weight="700" fill="#FDE68A">AI AUTOMATION</text>
+    <!-- Mini Spark/Doc Icon -->
+    <g transform="translate(328, 16)">
+      <rect x="0" y="0" width="34" height="34" rx="8" fill="#78350F" fill-opacity="0.35" stroke="#FBBF24" stroke-opacity="0.45"/>
+      <rect x="10" y="7" width="14" height="20" rx="2" fill="none" stroke="#FCD34D" stroke-width="1.5"/>
+      <line x1="13" y1="13" x2="21" y2="13" stroke="#FCD34D" stroke-width="1.4"/>
+      <line x1="13" y1="18" x2="21" y2="18" stroke="#FCD34D" stroke-width="1.4"/>
+      <line x1="13" y1="22" x2="18" y2="22" stroke="#FCD34D" stroke-width="1.4"/>
+    </g>
+    <text x="18" y="68" class="title" font-size="20" fill="#F8FAFC">InvoiceExtract IA</text>
+    <text x="18" y="92" class="sans" font-size="12.5" fill="#94A3B8">AI-assisted invoice parser turning raw</text>
+    <text x="18" y="110" class="sans" font-size="12.5" fill="#94A3B8">documents into clean accounting exports.</text>
+    <g transform="translate(18, 134)" class="mono" font-size="10" font-weight="600">
+      <rect x="0" y="0" width="84" height="24" rx="6" fill="#0F172A" stroke="#FBBF24" stroke-opacity="0.35"/>
+      <text x="42" y="15.5" text-anchor="middle" fill="#FDE68A">TypeScript</text>
+      <rect x="92" y="0" width="66" height="24" rx="6" fill="#0F172A" stroke="#FBBF24" stroke-opacity="0.35"/>
+      <text x="125" y="15.5" text-anchor="middle" fill="#FDE68A">AI / OCR</text>
+      <rect x="166" y="0" width="62" height="24" rx="6" fill="#0F172A" stroke="#FBBF24" stroke-opacity="0.35"/>
+      <text x="197" y="15.5" text-anchor="middle" fill="#FDE68A">Vercel</text>
+    </g>
+  </g>
+
+  <!-- CARD 6: Forestal Girona SaaS (Bottom Right) -->
+  <g transform="translate(810, 204)">
+    <rect x="0" y="0" width="382" height="178" rx="16" fill="url(#cardSurface)" stroke="#EC4899" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="18" y="0" width="120" height="3" rx="1.5" fill="url(#accentPink)"/>
+    <rect x="18" y="18" width="144" height="22" rx="11" fill="#500724" stroke="#F472B6" stroke-opacity="0.45"/>
+    <circle cx="30" cy="29" r="3.2" fill="#F472B6" class="led3"/>
+    <text x="40" y="33" class="mono" font-size="9.5" font-weight="700" fill="#FBCFE8">PRODUCTION ERP</text>
+    <!-- Mini Cloud/Edge Icon -->
+    <g transform="translate(328, 16)">
+      <rect x="0" y="0" width="34" height="34" rx="8" fill="#831843" fill-opacity="0.35" stroke="#F472B6" stroke-opacity="0.45"/>
+      <path d="M11 22 H23 A4 4 0 0 0 23 14 A5.5 5.5 0 0 0 12.5 13 A3.8 3.8 0 0 0 11 22 Z" fill="none" stroke="#F9A8D4" stroke-width="1.5"/>
+    </g>
+    <text x="18" y="68" class="title" font-size="20" fill="#F8FAFC">Forestal Girona</text>
+    <text x="18" y="92" class="sans" font-size="12.5" fill="#94A3B8">Operational &amp; commercial SaaS platform</text>
+    <text x="18" y="110" class="sans" font-size="12.5" fill="#94A3B8">built on Cloudflare Edge &amp; Holded API.</text>
+    <g transform="translate(18, 134)" class="mono" font-size="10" font-weight="600">
+      <rect x="0" y="0" width="84" height="24" rx="6" fill="#0F172A" stroke="#F472B6" stroke-opacity="0.35"/>
+      <text x="42" y="15.5" text-anchor="middle" fill="#FBCFE8">TypeScript</text>
+      <rect x="92" y="0" width="86" height="24" rx="6" fill="#0F172A" stroke="#F472B6" stroke-opacity="0.35"/>
+      <text x="135" y="15.5" text-anchor="middle" fill="#FBCFE8">Cloudflare</text>
+      <rect x="186" y="0" width="76" height="24" rx="6" fill="#0F172A" stroke="#F472B6" stroke-opacity="0.35"/>
+      <text x="224" y="15.5" text-anchor="middle" fill="#FBCFE8">SaaS ERP</text>
+    </g>
+  </g>
+</svg>

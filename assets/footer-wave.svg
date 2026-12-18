@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 135" width="100%" height="100%" role="img" aria-label="Footer — Crafted by Youssef Rahmouni">
+  <defs>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="35%" stop-color="#4C1D95"/>
+      <stop offset="70%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#6D28D9" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.7"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="1200" height="135" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+    @keyframes drift1 {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-28px); }
+    }
+    @keyframes drift2 {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(24px); }
+    }
+    .w1 { animation: drift1 9s ease-in-out infinite; }
+    .w2 { animation: drift2 11s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#footClip)">
+    <rect x="0" y="0" width="1200" height="135" fill="#080C16"/>
+
+    <!-- Back Wave -->
+    <path class="w2" d="M -60 52 Q 160 12 380 48 T 820 44 T 1260 50 L 1260 150 L -60 150 Z" fill="url(#wave2)"/>
+    <!-- Front Wave -->
+    <path class="w1" d="M -60 66 Q 180 28 420 62 T 900 58 T 1260 66 L 1260 150 L -60 150 Z" fill="url(#wave1)" fill-opacity="0.88"/>
+
+    <!-- Subtle glow hairline -->
+    <line x1="220" y1="96" x2="980" y2="96" stroke="#E2E8F0" stroke-opacity="0.22" stroke-width="1"/>
+
+    <text x="600" y="84" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#F8FAFC" letter-spacing="2.2">✦  CRAFTED BY YOUSSEF RAHMOUNI  ·  GIRONA, SPAIN  ✦</text>
+    <text x="600" y="116" text-anchor="middle" class="mono" font-size="10.5" fill="#DDD6FE" letter-spacing="1.2">IF I HAVE TO DO IT TWICE, I AUTOMATE IT  ·  ALWAYS BUILDING</text>
+  </g>
+</svg>

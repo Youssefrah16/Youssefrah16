@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 265" width="100%" height="100%" role="img" aria-label="Youssef Rahmouni — Engineering Telemetry &amp; Codebase Metrics">
+  <defs>
+    <linearGradient id="dashBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0F1D"/>
+      <stop offset="100%" stop-color="#110E24"/>
+    </linearGradient>
+    <linearGradient id="tileBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131930"/>
+      <stop offset="100%" stop-color="#0B0F1E"/>
+    </linearGradient>
+    <linearGradient id="dashBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.5"/>
+    </linearGradient>
+    <clipPath id="stackClip">
+      <rect x="0" y="0" width="496" height="12" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 800; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+    @keyframes pulseLed {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    .pulse { animation: pulseLed 2.2s ease-in-out infinite; }
+  </style>
+
+  <!-- Outer Container -->
+  <rect x="2" y="2" width="1196" height="261" rx="18" fill="url(#dashBg)" stroke="url(#dashBorder)" stroke-width="1.3"/>
+
+  <!-- LEFT PANEL: Real Codebase Language Footprint -->
+  <g transform="translate(28, 22)">
+    <rect x="0" y="0" width="548" height="221" rx="14" fill="url(#tileBg)" stroke="#7C3AED" stroke-opacity="0.28"/>
+
+    <!-- Header -->
+    <circle cx="24" cy="28" r="4" fill="#A855F7" class="pulse"/>
+    <text x="37" y="32" class="mono" font-size="12" font-weight="700" fill="#E2E8F0" letter-spacing="0.6">CODEBASE FOOTPRINT · 22 REPOS</text>
+    <text x="524" y="32" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">INCL. PRIVATE</text>
+
+    <!-- Stacked Multi-language Bar -->
+    <g transform="translate(24, 52)" clip-path="url(#stackClip)">
+      <rect x="0" y="0" width="292" height="12" fill="#3178C6"/>
+      <rect x="292" y="0" width="91" height="12" fill="#E34C26"/>
+      <rect x="383" y="0" width="51" height="12" fill="#F1E05A"/>
+      <rect x="434" y="0" width="30" height="12" fill="#3776AB"/>
+      <rect x="464" y="0" width="21" height="12" fill="#A855F7"/>
+      <rect x="485" y="0" width="11" height="12" fill="#38BDF8"/>
+    </g>
+
+    <!-- 2-Column Language Breakdown -->
+    <g transform="translate(24, 84)" class="mono" font-size="12">
+      <!-- Left Col -->
+      <g>
+        <circle cx="6" cy="8" r="4.5" fill="#3178C6"/>
+        <text x="19" y="12" fill="#F8FAFC" font-weight="600">TypeScript</text>
+        <text x="230" y="12" text-anchor="end" fill="#7DD3FC" font-weight="700">58.8%</text>
+        <rect x="19" y="20" width="211" height="4" rx="2" fill="#1E293B"/>
+        <rect x="19" y="20" width="124" height="4" rx="2" fill="#3178C6"/>
+      </g>
+
+      <g transform="translate(0, 44)">
+        <circle cx="6" cy="8" r="4.5" fill="#E34C26"/>
+        <text x="19" y="12" fill="#F8FAFC" font-weight="600">HTML5</text>
+        <text x="230" y="12" text-anchor="end" fill="#FCA5A5" font-weight="700">18.4%</text>
+        <rect x="19" y="20" width="211" height="4" rx="2" fill="#1E293B"/>
+        <rect x="19" y="20" width="44" height="4" rx="2" fill="#E34C26"/>
+      </g>
+
+      <g transform="translate(0, 88)">
+        <circle cx="6" cy="8" r="4.5" fill="#F1E05A"/>
+        <text x="19" y="12" fill="#F8FAFC" font-weight="600">JavaScript</text>
+        <text x="230" y="12" text-anchor="end" fill="#FEF08A" font-weight="700">10.3%</text>
+        <rect x="19" y="20" width="211" height="4" rx="2" fill="#1E293B"/>
+        <rect x="19" y="20" width="26" height="4" rx="2" fill="#F1E05A"/>
+      </g>
+
+      <!-- Right Col -->
+      <g transform="translate(264, 0)">
+        <circle cx="6" cy="8" r="4.5" fill="#3776AB"/>
+        <text x="19" y="12" fill="#F8FAFC" font-weight="600">Python</text>
+        <text x="230" y="12" text-anchor="end" fill="#93C5FD" font-weight="700">6.0%</text>
+        <rect x="19" y="20" width="211" height="4" rx="2" fill="#1E293B"/>
+        <rect x="19" y="20" width="22" height="4" rx="2" fill="#3776AB"/>
+      </g>
+
+      <g transform="translate(264, 44)">
+        <circle cx="6" cy="8" r="4.5" fill="#A855F7"/>
+        <text x="19" y="12" fill="#F8FAFC" font-weight="600">CSS / Tailwind</text>
+        <text x="230" y="12" text-anchor="end" fill="#D8B4FE" font-weight="700">4.3%</text>
+        <rect x="19" y="20" width="211" height="4" rx="2" fill="#1E293B"/>
+        <rect x="19" y="20" width="16" height="4" rx="2" fill="#A855F7"/>
+      </g>
+
+      <g transform="translate(264, 88)">
+        <circle cx="6" cy="8" r="4.5" fill="#38BDF8"/>
+        <text x="19" y="12" fill="#F8FAFC" font-weight="600">SQL / PLpgSQL</text>
+        <text x="230" y="12" text-anchor="end" fill="#67E8F9" font-weight="700">2.2%</text>
+        <rect x="19" y="20" width="211" height="4" rx="2" fill="#1E293B"/>
+        <rect x="19" y="20" width="11" height="4" rx="2" fill="#38BDF8"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- RIGHT PANEL: 2x2 KPI Bento Tiles -->
+  <g transform="translate(596, 22)">
+    <!-- Tile 1: Repositories -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="280" height="104" rx="14" fill="url(#tileBg)" stroke="#8B5CF6" stroke-opacity="0.35"/>
+      <text x="20" y="28" class="mono" font-size="10.5" font-weight="700" fill="#C4B5FD" letter-spacing="0.8">TOTAL REPOSITORIES</text>
+      <text x="20" y="68" class="title" font-size="34" fill="#FFFFFF">24</text>
+      <text x="72" y="65" class="mono" font-size="11" fill="#A78BFA">15+ live apps</text>
+      <text x="20" y="88" class="sans" font-size="11.5" fill="#94A3B8">Full-stack web, SaaS &amp; AI tools</text>
+    </g>
+
+    <!-- Tile 2: Contributions -->
+    <g transform="translate(296, 0)">
+      <rect x="0" y="0" width="280" height="104" rx="14" fill="url(#tileBg)" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <text x="20" y="28" class="mono" font-size="10.5" font-weight="700" fill="#7DD3FC" letter-spacing="0.8">12M CONTRIBUTIONS</text>
+      <text x="20" y="68" class="title" font-size="34" fill="#FFFFFF">139+</text>
+      <text x="114" y="65" class="mono" font-size="11" fill="#38BDF8">active builder</text>
+      <text x="20" y="88" class="sans" font-size="11.5" fill="#94A3B8">Continuous daily shipping &amp; R&amp;D</text>
+    </g>
+
+    <!-- Tile 3: IT Support FCR -->
+    <g transform="translate(0, 117)">
+      <rect x="0" y="0" width="280" height="104" rx="14" fill="url(#tileBg)" stroke="#34D399" stroke-opacity="0.35"/>
+      <text x="20" y="28" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7" letter-spacing="0.8">FIRST-CONTACT FCR</text>
+      <text x="20" y="68" class="title" font-size="34" fill="#FFFFFF">~75%</text>
+      <text x="118" y="65" class="mono" font-size="11" fill="#34D399">10 mo prod</text>
+      <text x="20" y="88" class="sans" font-size="11.5" fill="#94A3B8">Autonomous L1 IT resolution @ Bianna</text>
+    </g>
+
+    <!-- Tile 4: Academic Excellence -->
+    <g transform="translate(296, 117)">
+      <rect x="0" y="0" width="280" height="104" rx="14" fill="url(#tileBg)" stroke="#F472B6" stroke-opacity="0.35"/>
+      <text x="20" y="28" class="mono" font-size="10.5" font-weight="700" fill="#F9A8D4" letter-spacing="0.8">CAPSTONE &amp; SMX</text>
+      <text x="20" y="68" class="title" font-size="34" fill="#FFFFFF">10/10</text>
+      <text x="118" y="65" class="mono" font-size="11" fill="#F472B6">SMX 8.96/10</text>
+      <text x="20" y="88" class="sans" font-size="11.5" fill="#94A3B8">AutoMed IoT · Top of Class honors</text>
+    </g>
+  </g>
+</svg>
