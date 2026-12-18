@@ -83,7 +83,8 @@
 </p>
 
 <p align="center">
-  <sub><b>QUICK-LAUNCH LIVE APPS</b></sub><br/><br/>
+  <sub><b>QUICK-LAUNCH LIVE APPS &amp; FEATURED REPOS</b></sub><br/><br/>
+  <a href="https://github.com/Youssefrah16/PastiCAT" target="_blank"><img src="https://img.shields.io/badge/💊_PastiCAT_(10/10)-GitHub_Repo-2563EB?style=for-the-badge" alt="PastiCAT Repo" /></a>
   <a href="https://youssef-portfolio.vercel.app" target="_blank"><img src="https://img.shields.io/badge/🌐_Portfolio-Live-7C3AED?style=for-the-badge" alt="Live Portfolio" /></a>
   <a href="https://calendari-dam.vercel.app" target="_blank"><img src="https://img.shields.io/badge/📅_StudyFlow_DAM-Live-0891B2?style=for-the-badge" alt="Live StudyFlow DAM" /></a>
   <a href="https://autoradar-lac.vercel.app" target="_blank"><img src="https://img.shields.io/badge/📡_AutoRadar-Live-059669?style=for-the-badge" alt="Live AutoRadar" /></a>
