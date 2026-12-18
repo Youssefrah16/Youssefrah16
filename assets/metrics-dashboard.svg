@@ -121,7 +121,7 @@
       <rect x="0" y="0" width="280" height="104" rx="14" fill="url(#tileBg)" stroke="#38BDF8" stroke-opacity="0.35"/>
       <text x="20" y="28" class="mono" font-size="10.5" font-weight="700" fill="#7DD3FC" letter-spacing="0.8">12M CONTRIBUTIONS</text>
       <text x="20" y="68" class="title" font-size="34" fill="#FFFFFF">139+</text>
-      <text x="114" y="65" class="mono" font-size="11" fill="#38BDF8">active builder</text>
+      <text x="128" y="65" class="mono" font-size="11" fill="#38BDF8">active builder</text>
       <text x="20" y="88" class="sans" font-size="11.5" fill="#94A3B8">Continuous daily shipping &amp; R&amp;D</text>
     </g>
 
@@ -130,7 +130,7 @@
       <rect x="0" y="0" width="280" height="104" rx="14" fill="url(#tileBg)" stroke="#34D399" stroke-opacity="0.35"/>
       <text x="20" y="28" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7" letter-spacing="0.8">FIRST-CONTACT FCR</text>
       <text x="20" y="68" class="title" font-size="34" fill="#FFFFFF">~75%</text>
-      <text x="118" y="65" class="mono" font-size="11" fill="#34D399">10 mo prod</text>
+      <text x="134" y="65" class="mono" font-size="11" fill="#34D399">10 mo prod</text>
       <text x="20" y="88" class="sans" font-size="11.5" fill="#94A3B8">Autonomous L1 IT resolution @ Bianna</text>
     </g>
 
@@ -139,7 +139,7 @@
       <rect x="0" y="0" width="280" height="104" rx="14" fill="url(#tileBg)" stroke="#F472B6" stroke-opacity="0.35"/>
       <text x="20" y="28" class="mono" font-size="10.5" font-weight="700" fill="#F9A8D4" letter-spacing="0.8">CAPSTONE &amp; SMX</text>
       <text x="20" y="68" class="title" font-size="34" fill="#FFFFFF">10/10</text>
-      <text x="118" y="65" class="mono" font-size="11" fill="#F472B6">SMX 8.96/10</text>
+      <text x="134" y="65" class="mono" font-size="11" fill="#F472B6">SMX 8.96/10</text>
       <text x="20" y="88" class="sans" font-size="11.5" fill="#94A3B8">AutoMed IoT · Top of Class honors</text>
     </g>
   </g>

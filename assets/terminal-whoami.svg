@@ -55,7 +55,7 @@
   <!-- Tab pill -->
   <rect x="430" y="10" width="340" height="26" rx="8" fill="#0B0F1D" stroke="#8B5CF6" stroke-opacity="0.28"/>
   <text x="600" y="27" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">youssef@girona-lab: ~ $ neofetch --dev</text>
-  <text x="1126" y="27" class="mono" font-size="11" fill="#64748B">zsh · UTF-8</text>
+  <text x="1176" y="27" text-anchor="end" class="mono" font-size="11" fill="#64748B">zsh · UTF-8</text>
 
   <!-- Left Visual Emblem Column -->
   <g transform="translate(182, 186)">
@@ -80,13 +80,33 @@
     <text x="0" y="14" font-weight="700" fill="#A78BFA">youssefrah16<tspan fill="#64748B">@</tspan><tspan fill="#38BDF8">github.com</tspan></text>
     <text x="0" y="34" fill="#334155">────────────────────────────────────────────────────────────────────────</text>
 
-    <text x="0" y="60"><tspan fill="#A78BFA" font-weight="700">ROLE      </tspan><tspan fill="#475569">▸ </tspan><tspan fill="#F8FAFC">Software Developer · IT Support L1 · Systems &amp; AI Automation</tspan></text>
-    <text x="0" y="88"><tspan fill="#38BDF8" font-weight="700">EDUCATION </tspan><tspan fill="#475569">▸ </tspan><tspan fill="#E2E8F0">CFGS DAM @ Institut Montilivi  </tspan><tspan fill="#64748B">|</tspan><tspan fill="#BAE6FD">  CFGM SMX Top of Class (8.96/10)</tspan></text>
-    <text x="0" y="116"><tspan fill="#34D399" font-weight="700">EXPERIENCE</tspan><tspan fill="#475569">▸ </tspan><tspan fill="#E2E8F0">IT Support Technician @ Bianna </tspan><tspan fill="#6EE7B7">(10 months · ~75% First-Contact FCR)</tspan></text>
-    <text x="0" y="144"><tspan fill="#F472B6" font-weight="700">CERT &amp; OPS</tspan><tspan fill="#475569">▸ </tspan><tspan fill="#E2E8F0">Cisco CCENT · Active Directory · Microsoft 365 · Entra ID · GLPI/ITIL</tspan></text>
-    <text x="0" y="172"><tspan fill="#FBBF24" font-weight="700">HOMELAB   </tspan><tspan fill="#475569">▸ </tspan><tspan fill="#E2E8F0">Proxmox VE · Linux VMs · Docker · Ollama · Open WebUI · CasaOS</tspan></text>
-    <text x="0" y="200"><tspan fill="#818CF8" font-weight="700">LANGUAGES </tspan><tspan fill="#475569">▸ </tspan><tspan fill="#E2E8F0">Catalan · Spanish · Arabic/Darija </tspan><tspan fill="#94A3B8">(Native) · English (B2) · French</tspan></text>
-    <text x="0" y="228"><tspan fill="#2DD4BF" font-weight="700">MOTTO     </tspan><tspan fill="#475569">▸ </tspan><tspan fill="#FEF08A" font-style="italic">"If I have to do it twice, I automate it."</tspan></text>
+    <text x="0" y="60" fill="#A78BFA" font-weight="700">ROLE</text>
+    <text x="102" y="60" fill="#475569">▸</text>
+    <text x="120" y="60" fill="#F8FAFC">Software Developer · IT Support L1 · Systems &amp; AI Automation</text>
+
+    <text x="0" y="88" fill="#38BDF8" font-weight="700">EDUCATION</text>
+    <text x="102" y="88" fill="#475569">▸</text>
+    <text x="120" y="88" fill="#E2E8F0">CFGS DAM @ Institut Montilivi  <tspan fill="#64748B">|</tspan><tspan fill="#BAE6FD">  CFGM SMX Top of Class (8.96/10)</tspan></text>
+
+    <text x="0" y="116" fill="#34D399" font-weight="700">EXPERIENCE</text>
+    <text x="102" y="116" fill="#475569">▸</text>
+    <text x="120" y="116" fill="#E2E8F0">IT Support Technician @ Bianna <tspan fill="#6EE7B7">(10 months · ~75% First-Contact FCR)</tspan></text>
+
+    <text x="0" y="144" fill="#F472B6" font-weight="700">CERT &amp; OPS</text>
+    <text x="102" y="144" fill="#475569">▸</text>
+    <text x="120" y="144" fill="#E2E8F0">Cisco CCENT · Active Directory · Microsoft 365 · Entra ID · GLPI/ITIL</text>
+
+    <text x="0" y="172" fill="#FBBF24" font-weight="700">HOMELAB</text>
+    <text x="102" y="172" fill="#475569">▸</text>
+    <text x="120" y="172" fill="#E2E8F0">Proxmox VE · Linux VMs · Docker · Ollama · Open WebUI · CasaOS</text>
+
+    <text x="0" y="200" fill="#818CF8" font-weight="700">LANGUAGES</text>
+    <text x="102" y="200" fill="#475569">▸</text>
+    <text x="120" y="200" fill="#E2E8F0">Catalan · Spanish · Arabic/Darija <tspan fill="#94A3B8">(Native) · English (B2) · French</tspan></text>
+
+    <text x="0" y="228" fill="#2DD4BF" font-weight="700">MOTTO</text>
+    <text x="102" y="228" fill="#475569">▸</text>
+    <text x="120" y="228" fill="#FEF08A" font-style="italic">"If I have to do it twice, I automate it."</text>
 
     <!-- Terminal prompt + color swatches -->
     <g transform="translate(0, 256)">
