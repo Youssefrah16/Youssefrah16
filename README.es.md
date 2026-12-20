@@ -43,7 +43,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Youssefrah16/PastiCAT"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/es/card-pasticat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/es/card-pasticat-light.svg" /><img alt="PastiCAT — Repositorio público IoT (10/10 SMX)" src="./assets/es/card-pasticat-dark.svg" width="49%" /></picture></a>
+  <a href="https://github.com/Youssefrah16/PastiCAT"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/es/card-pasticat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/es/card-pasticat-light.svg" /><img alt="PastiCAT — Repositorio público IoT (10/10 SMR)" src="./assets/es/card-pasticat-dark.svg" width="49%" /></picture></a>
   &nbsp;
   <a href="https://calendari-dam.vercel.app/?demo=1"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/es/card-studyflow-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/es/card-studyflow-light.svg" /><img alt="StudyFlow DAM — Demo interactiva aislada" src="./assets/es/card-studyflow-dark.svg" width="49%" /></picture></a>
 </p>

@@ -23,10 +23,10 @@
       <circle cx="34" cy="140" r="5.2" fill="#10B981" opacity="0.72"/>
       <text x="54" y="140" class="sans" font-size="14.8" font-weight="700" fill="#FAFAFA">IT Support Technician  <tspan font-weight="500" fill="#C2C6D1">— Bianna (Celrà)</tspan></text>
       <text x="604" y="139" text-anchor="end" class="mono" font-size="10.8" font-weight="700" fill="#C2C6D1">OCT 25 – AUG 26</text>
-      <text x="54" y="161" class="sans" font-size="12.4" fill="#8B90A0">~10 effective mo · SMX internship (Oct–May) + paid summer contract (Jun–Aug)</text>
+      <text x="54" y="161" class="sans" font-size="12.4" fill="#8B90A0">~10 effective mo · SMR internship (Oct–May) + paid summer contract (Jun–Aug)</text>
 
       <circle cx="34" cy="202" r="5.2" fill="#E4E4E7" opacity="0.45"/>
-      <text x="54" y="202" class="sans" font-size="14.8" font-weight="700" fill="#FAFAFA">CFGM SMX  <tspan font-weight="500" fill="#C2C6D1">— Institut Pla de l'Estany</tspan></text>
+      <text x="54" y="202" class="sans" font-size="14.8" font-weight="700" fill="#FAFAFA">CFGM SMR  <tspan font-weight="500" fill="#C2C6D1">— Institut Pla de l'Estany</tspan></text>
       <text x="604" y="201" text-anchor="end" class="mono" font-size="10.8" font-weight="700" fill="#8B90A0">2024 – 2026</text>
       <text x="54" y="223" class="sans" font-size="12.4" fill="#8B90A0">2nd in class (8.94/10) · 10/10 capstone project (PastiCAT IoT)</text>
     </g>
@@ -41,7 +41,7 @@
       <rect x="20" y="68" width="278" height="6.5" rx="3.2" fill="#272A36"/><rect x="20" y="68" width="278" height="6.5" rx="3.2" fill="#10B981"/>
 
       <text x="20" y="95" class="sans" font-size="13" font-weight="700" fill="#FAFAFA">English</text>
-      <text x="298" y="95" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#C2C6D1">B1 (PREP B2)</text>
+      <text x="298" y="95" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#C2C6D1">B1+</text>
       <rect x="20" y="102" width="278" height="6.5" rx="3.2" fill="#272A36"/><rect x="20" y="102" width="186" height="6.5" rx="3.2" fill="#10B981" opacity="0.72"/>
 
       <text x="20" y="129" class="sans" font-size="13" font-weight="700" fill="#FAFAFA">French</text>

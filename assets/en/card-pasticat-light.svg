@@ -12,7 +12,7 @@
     <line x1="18" y1="1.2" x2="472" y2="1.2" stroke="#059669" stroke-opacity="0.65" stroke-width="1.4"/>
     <rect x="24" y="22" width="166" height="26" rx="13" fill="#ECFDF5" stroke="#059669" stroke-opacity="0.5" stroke-width="1"/>
     <circle cx="39" cy="35" r="3.4" fill="#059669"/>
-    <text x="50" y="39" class="mono" font-size="10.4" font-weight="700" fill="#047857" letter-spacing="0.7">PUBLIC · 10/10 SMX</text>
+    <text x="50" y="39" class="mono" font-size="10.4" font-weight="700" fill="#047857" letter-spacing="0.7">PUBLIC · 10/10 SMR</text>
 
     <g transform="translate(422, 56)">
       <ellipse cx="0" cy="14" rx="40" ry="17" fill="#6B7280" opacity="0.18"/>
