@@ -1,0 +1,55 @@
+﻿name: Update 3D Contribution City
+
+on:
+  schedule:
+    - cron: "0 6 * * 0" # Sundays 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-city:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check optional token
+        id: check
+        env:
+          PAT: ${{ secrets.PROFILE_STATS_TOKEN }}
+        run: |
+          if [ -z "$PAT" ]; then
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "PROFILE_STATS_TOKEN not configured — keeping current committed SVGs."
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout repository
+        if: steps.check.outputs.enabled == 'true'
+        uses: actions/checkout@v4
+
+      - name: Fetch anonymized contribution calendar
+        if: steps.check.outputs.enabled == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+        run: |
+          gh api graphql \
+            -f query='query($u:String!) { user(login:$u) { contributionsCollection { totalCommitContributions restrictedContributionsCount contributionCalendar { totalContributions weeks { contributionDays { date contributionCount contributionLevel weekday } } } } } }' \
+            -f u="${{ github.repository_owner }}" > /tmp/calendar.json
+
+      - name: Render dark & light 3D isometric city SVGs (EN, ES, CA)
+        if: steps.check.outputs.enabled == 'true'
+        run: python3 scripts/generate_city_svg.py /tmp/calendar.json assets
+
+      - name: Commit updated SVGs if changed
+        if: steps.check.outputs.enabled == 'true'
+        run: |
+          if [ -n "$(git status --porcelain assets/*/city-3d-*.svg)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/en/city-3d-*.svg assets/es/city-3d-*.svg assets/ca/city-3d-*.svg
+            git commit -m "chore: refresh localized 3D contribution city SVGs"
+            git push
+          else
+            echo "No changes to commit."
+          fi

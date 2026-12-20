@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 304" width="100%" role="img" aria-label="youssef@girona ops.yml">
+  <defs>
+    <linearGradient id="tbg-dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#15171E"/><stop offset="100%" stop-color="#0E1015"/></linearGradient>
+    <clipPath id="tclip-dark"><rect x="0.5" y="0.5" width="999" height="303" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+  </style>
+  <g clip-path="url(#tclip-dark)">
+    <rect width="1000" height="304" fill="url(#tbg-dark)"/>
+    <rect width="1000" height="40" fill="#1B1E27"/>
+    <line x1="0" y1="40" x2="1000" y2="40" stroke="#2E313D" stroke-width="1"/>
+    <circle cx="24" cy="20" r="5.2" fill="#6B7280"/>
+    <circle cx="42" cy="20" r="5.2" fill="#9CA3AF"/>
+    <circle cx="60" cy="20" r="5.2" fill="#34D399"/>
+    <text x="500" y="24.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#C2C6D1">youssef@girona  —  ops.yml</text>
+    <rect x="902" y="9" width="78" height="22" rx="11" fill="#122620" stroke="#10B981" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="941" y="23.5" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" fill="#34D399">● ACTIVO</text>
+
+    <g transform="translate(22, 56)">
+      <rect x="0" y="0" width="212" height="200" rx="12" fill="#181A22" stroke="#2E313D" stroke-width="1"/>
+      <circle cx="18" cy="22" r="3.4" fill="#10B981"/>
+      <text x="29" y="26" class="mono" font-size="10" font-weight="700" fill="#34D399" letter-spacing="0.9">TELEMETRÍA NODO</text>
+      <line x1="14" y1="38" x2="198" y2="38" stroke="#2E313D" stroke-width="1" opacity="0.7"/>
+      <text x="16" y="58" class="mono" font-size="10" fill="#8B90A0">USUARIO</text>
+      <text x="196" y="58" text-anchor="end" class="mono" font-size="10.6" font-weight="700" fill="#FAFAFA">@Youssefrah16</text>
+      <text x="16" y="79" class="mono" font-size="10" fill="#8B90A0">EXP. REAL</text>
+      <text x="196" y="79" text-anchor="end" class="mono" font-size="10.6" font-weight="700" fill="#34D399">~10 meses IT</text>
+      <line x1="14" y1="93" x2="198" y2="93" stroke="#2E313D" stroke-width="1" opacity="0.7"/>
+      <text x="16" y="112" class="mono" font-size="9.6" font-weight="700" fill="#C2C6D1">SOPORTE IT</text>
+      <rect x="16" y="118" width="180" height="6" rx="3" fill="#272A36"/><rect x="16" y="118" width="154" height="6" rx="3" fill="#10B981"/>
+      <text x="16" y="143" class="mono" font-size="9.6" font-weight="700" fill="#C2C6D1">SISTEMAS / SMX</text>
+      <rect x="16" y="149" width="180" height="6" rx="3" fill="#272A36"/><rect x="16" y="149" width="136" height="6" rx="3" fill="#10B981" opacity="0.72"/>
+      <text x="16" y="174" class="mono" font-size="9.6" font-weight="700" fill="#C2C6D1">CÓDIGO DAM (1.º)</text>
+      <rect x="16" y="180" width="180" height="6" rx="3" fill="#272A36"/><rect x="16" y="180" width="98" height="6" rx="3" fill="#E4E4E7" opacity="0.6"/>
+    </g>
+
+    <g transform="translate(260, 76)" class="mono">
+      <text x="0" y="0" font-size="14.5" font-weight="700" fill="#34D399">$ <tspan fill="#FAFAFA">cat ops.yml</tspan><tspan fill="#10B981" class="cursor"> ▌</tspan></text>
+      <text x="0" y="36" font-size="13.4" font-weight="700" fill="#34D399">bianna_ops</text><text x="108" y="36" font-size="13.4" fill="#8B90A0">│</text><text x="128" y="36" font-size="13.4" font-weight="500" fill="#FAFAFA">GLPI, Google Workspace, PCs y cableado (+AD/M365)</text><text x="0" y="68" font-size="13.4" font-weight="700" fill="#34D399">contrato</text><text x="108" y="68" font-size="13.4" fill="#8B90A0">│</text><text x="128" y="68" font-size="13.4" font-weight="500" fill="#FAFAFA">Recontratado en verano tras las prácticas de SMX</text><text x="0" y="100" font-size="13.4" font-weight="700" fill="#34D399">estudios</text><text x="108" y="100" font-size="13.4" fill="#8B90A0">│</text><text x="128" y="100" font-size="13.4" font-weight="500" fill="#FAFAFA">1.º CFGS DAM @ Montilivi (C#, SQL, HTML/CSS, XSD)</text><text x="0" y="132" font-size="13.4" font-weight="700" fill="#34D399">smx_labs</text><text x="108" y="132" font-size="13.4" fill="#8B90A0">│</text><text x="128" y="132" font-size="13.4" font-weight="500" fill="#FAFAFA">Servidores Linux: OpenLDAP · Samba · CUPS · VBox</text><text x="0" y="164" font-size="13.4" font-weight="700" fill="#34D399">disponible</text><text x="108" y="164" font-size="13.4" fill="#8B90A0">│</text><text x="128" y="164" font-size="13.4" font-weight="500" fill="#FAFAFA">Jun 2027 · FP Dual y roles IT/Dev (Girona / BCN)</text>
+    </g>
+
+    <rect x="0" y="272" width="1000" height="32" fill="#1B1E27"/>
+    <line x1="0" y1="272" x2="1000" y2="272" stroke="#2E313D" stroke-width="1"/>
+    <text x="24" y="292" class="mono" font-size="11" font-weight="600" fill="#8B90A0">YAML · UTF-8 · RESUMEN OPERATIVO</text>
+    <text x="976" y="292" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#34D399">ESTADO: DISPONIBLE FP DUAL 2027</text>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="303" rx="18" fill="none" stroke="#2E313D" stroke-width="1.1"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="262" height="42" viewBox="0 0 262 42" role="img" aria-label="StudyFlow DAM">
+  <rect x="0.5" y="0.5" width="261" height="41" rx="12" fill="#FFFFFF" stroke="#CDD2DC" stroke-width="1.15"/>
+  <g transform="translate(16, 12)"><polygon points="9,1 17,15.5 1,15.5" fill="#047857"/></g>
+  <text x="45" y="25.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#0F1117">StudyFlow <tspan font-weight="600" fill="#525866">· Demo en Viu</tspan></text>
+  <text x="244" y="25.5" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#047857">↗</text>
+</svg>

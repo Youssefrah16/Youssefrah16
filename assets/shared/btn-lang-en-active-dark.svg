@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="30" viewBox="0 0 112 30" role="img" aria-label="English">
+  <rect x="0.5" y="0.5" width="111" height="29" rx="14.5" fill="#102820" stroke="#10B981" stroke-width="1.1"/>
+  <circle cx="17" cy="15" r="3.4" fill="#10B981"/>
+  <text x="64" y="19" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#34D399">English</text>
+</svg>

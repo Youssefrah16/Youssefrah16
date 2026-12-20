@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 122" width="100%" role="img" aria-label="Connectem a LinkedIn">
+  <defs>
+    <linearGradient id="fbg-dark" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#15171E"/><stop offset="100%" stop-color="#181B24"/></linearGradient>
+    <radialGradient id="fglow-dark" cx="85%" cy="50%" r="42%"><stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/><stop offset="100%" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fline-dark" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#10B981" stop-opacity="0.1"/><stop offset="50%" stop-color="#34D399" stop-opacity="0.85"/><stop offset="100%" stop-color="#10B981" stop-opacity="0.1"/></linearGradient>
+    <clipPath id="fclip-dark"><rect x="0.5" y="0.5" width="999" height="121" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <g clip-path="url(#fclip-dark)">
+    <rect width="1000" height="122" fill="url(#fbg-dark)"/>
+    <line x1="40" y1="0" x2="40" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="80" y1="0" x2="80" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="120" y1="0" x2="120" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="160" y1="0" x2="160" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="200" y1="0" x2="200" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="240" y1="0" x2="240" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="280" y1="0" x2="280" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="320" y1="0" x2="320" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="360" y1="0" x2="360" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="400" y1="0" x2="400" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="440" y1="0" x2="440" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="480" y1="0" x2="480" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="520" y1="0" x2="520" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="560" y1="0" x2="560" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="600" y1="0" x2="600" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="640" y1="0" x2="640" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="680" y1="0" x2="680" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="720" y1="0" x2="720" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="760" y1="0" x2="760" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="800" y1="0" x2="800" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="840" y1="0" x2="840" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="880" y1="0" x2="880" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="920" y1="0" x2="920" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/><line x1="960" y1="0" x2="960" y2="122" stroke="#1F222C" stroke-width="1" opacity="0.45"/>
+    <rect width="1000" height="122" fill="url(#fglow-dark)"/>
+    <line x1="28" y1="110" x2="972" y2="110" stroke="url(#fline-dark)" stroke-width="1.4"/>
+    <circle cy="110" r="3.0" fill="#34D399"><animate attributeName="cx" values="40;960;40" dur="7.5s" repeatCount="indefinite"/></circle>
+
+    <circle cx="40" cy="30" r="3.5" fill="#10B981"/>
+    <text x="52" y="34" class="mono" font-size="11" font-weight="700" fill="#34D399" letter-spacing="1.1">DISPONIBLE PER A FP DUAL 2027 I ROLS JUNIOR IT/DEV</text>
+    <text x="34" y="67" class="sans" font-size="22" font-weight="800" fill="#FAFAFA" letter-spacing="-0.4">Connectem a LinkedIn</text>
+    <text x="34" y="92" class="mono" font-size="12" font-weight="500" fill="#C2C6D1">Youssef Rahmouni  ·  Girona / Barcelona  ·  Act. Des 2026</text>
+
+    <g transform="translate(736, 36)">
+      <rect x="0" y="0" width="230" height="48" rx="13" fill="#FAFAFA" stroke="#5A6075" stroke-opacity="0.45" stroke-width="1"/>
+      <g transform="translate(20, 14)">
+        <rect x="0" y="0" width="20" height="20" rx="4" fill="#0A66C2"/>
+        <rect x="4" y="8" width="2.6" height="8" fill="#FFFFFF"/><circle cx="5.3" cy="5.3" r="1.5" fill="#FFFFFF"/>
+        <path d="M 9 8 H 11.4 V 9.3 C 12 8.4 13 7.8 14.3 7.8 C 16.4 7.8 17.2 9.1 17.2 11.4 V 16 H 14.6 V 12 C 14.6 10.8 14.1 10.1 13.1 10.1 C 12 10.1 11.6 10.9 11.6 12 V 16 H 9 Z" fill="#FFFFFF"/>
+      </g>
+      <text x="52" y="29" class="sans" font-size="14.2" font-weight="700" fill="#0F1117">Connectar ara</text>
+      <text x="210" y="29" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#0F1117" opacity="0.8">↗</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="121" rx="18" fill="none" stroke="#2E313D" stroke-width="1.1"/>
+</svg>
