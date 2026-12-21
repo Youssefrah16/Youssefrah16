@@ -18,12 +18,12 @@
       <circle cx="34" cy="78" r="5.2" fill="#059669"/>
       <text x="54" y="78" class="sans" font-size="14.8" font-weight="700" fill="#0F1117">CFGS DAM (1.er Curso)  <tspan font-weight="500" fill="#2A2E39">— Institut Montilivi</tspan></text>
       <text x="604" y="77" text-anchor="end" class="mono" font-size="10.8" font-weight="700" fill="#047857">2026 – ACTUAL</text>
-      <text x="54" y="99" class="sans" font-size="12.4" fill="#525866">1.ª puntuación asignada en DAM (15,20 vía CFGM)</text>
+      <text x="54" y="99" class="sans" font-size="12.4" fill="#525866">1.ª nota ponderada de admisión (vía CFGM)</text>
 
       <circle cx="34" cy="140" r="5.2" fill="#059669" opacity="0.72"/>
       <text x="54" y="140" class="sans" font-size="14.8" font-weight="700" fill="#0F1117">Técnico de Soporte IT  <tspan font-weight="500" fill="#2A2E39">— Bianna (Celrà)</tspan></text>
       <text x="604" y="139" text-anchor="end" class="mono" font-size="10.8" font-weight="700" fill="#2A2E39">OCT 25 – AGO 26</text>
-      <text x="54" y="161" class="sans" font-size="12.4" fill="#525866">~10 meses efectivos · Prácticas SMR (oct–may) + contrato verano (jun–ago)</text>
+      <text x="54" y="161" class="sans" font-size="12.4" fill="#525866">Prácticas SMR (oct–may) + contrato de verano (jun–ago)</text>
 
       <circle cx="34" cy="202" r="5.2" fill="#1F2937" opacity="0.45"/>
       <text x="54" y="202" class="sans" font-size="14.8" font-weight="700" fill="#0F1117">CFGM SMR  <tspan font-weight="500" fill="#2A2E39">— Institut Pla de l'Estany</tspan></text>
@@ -32,26 +32,24 @@
     </g>
 
     <g transform="translate(662, 20)">
-      <rect x="0" y="0" width="318" height="148" rx="16" fill="#FFFFFF" stroke="#CDD2DC" stroke-width="1"/>
+      <rect x="0" y="0" width="318" height="124" rx="16" fill="#FFFFFF" stroke="#CDD2DC" stroke-width="1"/>
       <text x="20" y="27" class="mono" font-size="11" font-weight="700" fill="#047857" letter-spacing="1.2">IDIOMAS</text>
       <line x1="20" y1="39" x2="298" y2="39" stroke="#CDD2DC" stroke-width="1" opacity="0.7"/>
 
-      <text x="20" y="61" class="sans" font-size="13" font-weight="700" fill="#0F1117">ES · CA · Darija</text>
-      <text x="298" y="61" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#047857">NATIVOS</text>
-      <rect x="20" y="68" width="278" height="6.5" rx="3.2" fill="#E2E5EC"/><rect x="20" y="68" width="278" height="6.5" rx="3.2" fill="#059669"/>
+      <text x="20" y="63" class="sans" font-size="13" font-weight="700" fill="#0F172A">ES · CA · Darija</text>
+      <text x="298" y="63" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#047857">NATIVOS</text>
+      <rect x="20" y="71" width="278" height="6.5" rx="3.2" fill="#E2E5EC"/><rect x="20" y="71" width="278" height="6.5" rx="3.2" fill="#059669"/>
 
-      <text x="20" y="95" class="sans" font-size="13" font-weight="700" fill="#0F1117">Inglés</text>
-      <text x="298" y="95" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#2A2E39">B1+</text>
-      <rect x="20" y="102" width="278" height="6.5" rx="3.2" fill="#E2E5EC"/><rect x="20" y="102" width="186" height="6.5" rx="3.2" fill="#059669" opacity="0.72"/>
+      <text x="20" y="99" class="sans" font-size="13" font-weight="700" fill="#0F172A">Inglés</text>
+      <text x="298" y="99" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#334155">B1 → B2</text>
+      <rect x="20" y="106" width="278" height="6.5" rx="3.2" fill="#E2E5EC"/><rect x="20" y="106" width="168" height="6.5" rx="3.2" fill="#059669" opacity="0.75"/>
 
-      <text x="20" y="129" class="sans" font-size="13" font-weight="700" fill="#0F1117">Francés</text>
-      <text x="298" y="129" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#525866">BÁSICO</text>
-      <rect x="20" y="136" width="278" height="6.5" rx="3.2" fill="#E2E5EC"/><rect x="20" y="136" width="76" height="6.5" rx="3.2" fill="#525866"/>
-
-      <rect x="0" y="160" width="318" height="84" rx="16" fill="#FFFFFF" stroke="#CDD2DC" stroke-width="1"/>
-      <text x="20" y="185" class="mono" font-size="11" font-weight="700" fill="#047857" letter-spacing="1.2">FOCO ACTUAL</text>
-      <text x="20" y="208" class="sans" font-size="12.4" font-weight="600" fill="#2A2E39">●  C#, SQL y fluidez en inglés B2</text>
-      <text x="20" y="229" class="sans" font-size="12.4" font-weight="600" fill="#2A2E39">●  Disponible jun 2027 (FP Dual)</text>
+      <rect x="0" y="136" width="318" height="108" rx="16" fill="#FFFFFF" stroke="#CDD2DC" stroke-width="1"/>
+      <text x="20" y="161" class="mono" font-size="11" font-weight="700" fill="#047857" letter-spacing="1.2">FOCO ACTUAL</text>
+      <line x1="20" y1="171" x2="298" y2="171" stroke="#CDD2DC" stroke-width="1" opacity="0.7"/>
+      <text x="20" y="192" class="sans" font-size="12.4" font-weight="600" fill="#334155">●  C#, SQL y .NET MAUI</text>
+      <text x="20" y="211" class="sans" font-size="12.4" font-weight="600" fill="#334155">●  Inglés hacia nivel B2</text>
+      <text x="20" y="230" class="sans" font-size="12.4" font-weight="600" fill="#334155">●  Disponible jun 2027 (FP Dual)</text>
     </g>
   </g>
   <rect x="0.5" y="0.5" width="999" height="283" rx="18" fill="none" stroke="#CDD2DC" stroke-width="1.1"/>

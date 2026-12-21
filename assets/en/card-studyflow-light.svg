@@ -25,7 +25,7 @@
 
     <text x="24" y="88" class="sans" font-size="27" font-weight="800" fill="#0F1117" letter-spacing="-0.6">StudyFlow DAM</text>
     <text x="24" y="114" class="mono" font-size="12.2" font-weight="600" fill="#047857">Shared Academic Calendar</text>
-    <text x="24" y="144" class="sans" font-size="13.3" fill="#2A2E39">Student tool built with AI-assisted prototyping (private repo).</text>
+    <text x="24" y="144" class="sans" font-size="13.3" fill="#2A2E39">1st-year DAM calendar (imports Moodle .ics).</text>
     <text x="24" y="164" class="sans" font-size="13.3" fill="#2A2E39">Click-to-try demo runs on isolated fictional local data.</text>
 
     <g transform="translate(24, 184)"><rect x="0" y="0" width="104" height="26" rx="7" fill="#FFFFFF" stroke="#CDD2DC" stroke-width="1"/><text x="52.0" y="17" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#0F1117">Isolated Demo</text><rect x="111" y="0" width="96" height="26" rx="7" fill="#FFFFFF" stroke="#CDD2DC" stroke-width="1"/><text x="159.0" y="17" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#0F1117">AI-Assisted</text><rect x="214" y="0" width="86" height="26" rx="7" fill="#FFFFFF" stroke="#CDD2DC" stroke-width="1"/><text x="257.0" y="17" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#0F1117">No Login</text><rect x="307" y="0" width="122" height="26" rx="7" fill="#FFFFFF" stroke="#CDD2DC" stroke-width="1"/><text x="368.0" y="17" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#0F1117">Vercel · Supabase</text></g>
